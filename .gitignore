@@ -34,3 +34,6 @@ go.work.sum
 # .vscode/
 
 bpf/vmlinux.h
+
+# Lugo binary
+lugoo
